@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Portrait Studio</title>
+<style>
+:root{color-scheme:dark;--bg:#07080d;--ink:#f1f3f8;--mut:#9aa3b5;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 system-ui,sans-serif;padding:20px;min-height:100vh}
+main{max-width:420px;margin:0 auto;display:grid;gap:16px}
+h1{margin:8px 0 0;font:800 28px/1.1 system-ui,sans-serif;text-align:center}
+p.sub{margin:0;text-align:center;color:var(--mut)}
+a.card{display:block;border-radius:18px;padding:26px 20px;text-decoration:none;color:var(--ink);border:1px solid #2a3140}
+a.card h2{margin:0 0 6px;font-size:22px}
+a.card span{color:var(--mut);font-size:14px}
+a.ascii{background:linear-gradient(160deg,#05070a,#10200a);border-color:#b6ff3b66}
+a.ascii h2{color:#b6ff3b;font-family:ui-monospace,Menlo,Consolas,monospace}
+a.cupid{background:linear-gradient(160deg,#0b0726,#2d1a86);border-color:#ff8fc766}
+a.cupid h2{color:#ff8fc7}
+a.card:active{transform:scale(.98)}
+:focus-visible{outline:2px solid #fff;outline-offset:2px}
+
+.tag{text-align:center;margin:18px auto 6px;font:600 13px system-ui,sans-serif;color:#8b95a7}.tag a{color:#ffffff;font-weight:800;letter-spacing:.06em;text-decoration:none;border-bottom:1px solid currentColor}
+</style>
+</head>
+<body>
+<main>
+<h1>Portrait Studio</h1>
+<p class="sub">Pick a theme, upload a selfie, record the video.</p>
+<a class="card ascii" href="ascii.html"><h2>Living ASCII</h2><span>Your face built from thousands of glowing text characters.</span></a>
+<a class="card cupid" href="cupid.html"><h2>Cupid Portrait</h2><span>Cupids paint you under a starry pink night sky.</span></a>
+<p class="tag">Designed by <a href="https://www.instagram.com/bynex_builds?dmpr=MTAycGZjcTd6cGxmZg==" target="_blank" rel="noopener noreferrer">BYNEX</a></p>
+</main>
+</body>
+</html>
